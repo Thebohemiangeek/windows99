@@ -19,14 +19,35 @@ const projects: Project[] = [
     name: 'Windows 99',
     year: '2020',
     description: 'This desktop. A Windows 95 redesign, rebuilt in 2026 with React 19 and TypeScript.',
+    live: 'https://windows99-citronred.netlify.app/',
     source: 'https://github.com/Thebohemiangeek/windows99',
   },
   {
     name: 'Drink Me',
     year: '2020',
-    description: 'Demo tea shop built with Gatsby, Contentful and Snipcart.',
+    description: 'Demo tea shop, rebuilt in 2026 with Astro, TypeScript and a Snipcart cart.',
     live: 'https://drinkmetea.netlify.app/',
     source: 'https://github.com/Thebohemiangeek/Drink-Me',
+  },
+  {
+    name: 'Week Scapade',
+    year: '2020',
+    description: 'Short-break travel site, rebuilt in 2026 with Astro: filters, trip pages, view transitions.',
+    live: 'https://theweekgetaway.netlify.app/',
+    source: 'https://github.com/Thebohemiangeek/TravelWeb',
+  },
+  {
+    name: 'Toomalie Day',
+    year: '2020',
+    description: 'Concept Wonderland tea room, rebuilt in 2026 as a CSS Grid and subgrid showcase.',
+    live: 'https://restaurantalia.netlify.app/',
+    source: 'https://github.com/Thebohemiangeek/restaurant',
+  },
+  {
+    name: 'Mdx Blog',
+    year: '2020',
+    description: 'MDX blog rebuilt in 2026 with Astro: tags, RSS, dark mode, about 1 KB of JS.',
+    live: 'https://mdxblog-citronred.netlify.app/',
   },
   {
     name: 'Geometric Crystals',
@@ -49,7 +70,8 @@ const projects: Project[] = [
   {
     name: 'Todo List',
     year: '2019',
-    description: 'A to-do list written in vanilla JavaScript.',
+    description: 'Framework-free to-do app, rebuilt in 2026 in TypeScript: offline, undo, keyboard reorder.',
+    live: 'https://todolist-citronred.netlify.app/',
     source: 'https://github.com/Thebohemiangeek/TodoList',
   },
 ];
